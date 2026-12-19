@@ -1,0 +1,3 @@
+/home/fabio/Projetos/loterias-desktop-cpp/build/CMakeFiles/loterias-desktop.dir
+/home/fabio/Projetos/loterias-desktop-cpp/build/CMakeFiles/edit_cache.dir
+/home/fabio/Projetos/loterias-desktop-cpp/build/CMakeFiles/rebuild_cache.dir

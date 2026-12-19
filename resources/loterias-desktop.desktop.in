@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Loterias — Simuladores
+Comment=Simuladores de Lotofácil, Mega-Sena, Quina e Lotomania
+Exec=@LOTERIAS_EXE_PATH@
+Terminal=false
+Categories=Utility;
+StartupNotify=true

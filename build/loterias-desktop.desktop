@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Loterias — Simuladores
+Comment=Simuladores de Lotofácil, Mega-Sena, Quina e Lotomania
+Exec=/home/fabio/Projetos/loterias-desktop-cpp/build/loterias-desktop
+Terminal=false
+Categories=Utility;
+StartupNotify=true

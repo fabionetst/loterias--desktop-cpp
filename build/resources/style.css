@@ -1,0 +1,484 @@
+window,
+.app-root {
+    background-color: #f5f6f2;
+    color: #242a24;
+    font-family: "DM Sans", "Manrope", "Cantarell", "Sans", sans-serif;
+}
+
+.home-topbar,
+.sim-topbar {
+    border-bottom: 1px solid rgba(36, 42, 36, 0.08);
+    padding: 16px 0;
+}
+
+.brand-mark {
+    background-color: #23845b;
+    color: #ffffff;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 16px;
+    min-width: 32px;
+    min-height: 32px;
+}
+
+.brand-text {
+    color: #242a24;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.brand-accent {
+    color: #23845b;
+}
+
+.header-label {
+    color: #626b61;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.eyebrow,
+.section-kicker,
+.stats-heading {
+    color: #23845b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.stats-heading {
+    color: #8c938a;
+}
+
+.home-title {
+    color: #242a24;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.home-description {
+    color: #626b61;
+    font-size: 15px;
+}
+
+.hero-title {
+    color: #242a24;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.hero-title-accent {
+    color: #23845b;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.hero-copy {
+    color: #777e75;
+    font-size: 14px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid rgba(38, 48, 39, 0.08);
+    border-radius: 15px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(34, 46, 34, 0.05);
+}
+
+.home-card-btn {
+    background-image: none;
+    background-color: #ffffff;
+    border: 1px solid #e6eae2;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(34, 46, 34, 0.03);
+    transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.home-card-btn:hover {
+    background-color: #fbfdfb;
+    border-color: #9ec8ac;
+    box-shadow: 0 10px 26px rgba(36, 42, 36, 0.08);
+}
+
+.home-card-icon {
+    background-color: #e8f4ec;
+    color: #176746;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 800;
+    min-width: 52px;
+    min-height: 52px;
+}
+
+.home-card-title {
+    color: #242a24;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.home-card-desc {
+    color: #737a71;
+    font-size: 13px;
+}
+
+.home-card-action {
+    color: #176746;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.topbar-home-btn {
+    background-image: none;
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 1px solid #dfe9df;
+    border-radius: 999px;
+    color: #176746;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 14px;
+}
+
+.topbar-home-btn:hover {
+    background-color: #ffffff;
+    border-color: #a9cfb6;
+}
+
+.card-title {
+    color: #242a24;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.muted {
+    color: #81877f;
+    font-size: 12px;
+}
+
+.selection-count-box {
+    border: 1px solid #e5eee6;
+    border-radius: 9px;
+    padding: 8px 12px;
+    background-color: #fbfdfb;
+}
+
+.selection-count-val {
+    color: #23845b;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.selection-count-total {
+    color: #8f9e90;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.number-btn {
+    background-image: none;
+    background-color: #ffffff;
+    border: 1px solid #e4e8e1;
+    border-radius: 999px;
+    color: #3e473e;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 0;
+    min-width: 44px;
+    min-height: 44px;
+    transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.number-btn-compact {
+    min-width: 40px;
+    min-height: 40px;
+    font-size: 13px;
+}
+
+.number-btn:hover {
+    border-color: #9dc9aa;
+    background-color: #f3f9f4;
+}
+
+.number-btn.is-selected,
+.number-btn:checked {
+    background-color: #23845b;
+    border-color: #23845b;
+    color: #ffffff;
+    box-shadow: 0 3px 8px rgba(35, 132, 91, 0.25);
+}
+
+.number-btn.is-selected:hover,
+.number-btn:checked:hover {
+    background-color: #176746;
+    border-color: #176746;
+    color: #ffffff;
+}
+
+.text-btn {
+    background-image: none;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    color: #737b72;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 6px;
+}
+
+.text-btn:hover {
+    color: #176746;
+}
+
+.summary-spark {
+    color: #87bb91;
+    font-size: 18px;
+}
+
+.result-message {
+    color: #757c73;
+    font-size: 12px;
+}
+
+.result-ball {
+    background-color: #e8f4ec;
+    border: 1px solid #d5e9da;
+    border-radius: 999px;
+    color: #176746;
+    font-size: 11px;
+    font-weight: 700;
+    min-width: 32px;
+    min-height: 32px;
+}
+
+.result-placeholder {
+    color: #9ca398;
+    font-size: 12px;
+}
+
+.stats-divider {
+    background-color: #e9ebe5;
+    min-height: 1px;
+}
+
+.stat-item {
+    border: 1px solid #e9ebe5;
+    border-radius: 8px;
+    padding: 8px 10px;
+    background-color: #ffffff;
+}
+
+.stat-item.is-within-range {
+    border-color: #dcebe0;
+    background-color: #f8fbf8;
+}
+
+.stat-item.is-outside-range {
+    border-color: #f0d7d2;
+    background-color: #fff8f6;
+}
+
+.stat-label {
+    color: #6e756b;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.stat-value {
+    color: #242a24;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.stat-target {
+    color: #8a9187;
+    font-size: 9px;
+}
+
+.stats-warning {
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 11px;
+}
+
+.stats-warning.is-neutral {
+    background-color: #f5f6f2;
+    color: #6c746b;
+}
+
+.stats-warning.is-within-range {
+    background-color: #edf7ef;
+    color: #276843;
+}
+
+.stats-warning.is-outside-range {
+    background-color: #fff0ed;
+    color: #a13d31;
+}
+
+.btn-primary {
+    background-image: none;
+    background-color: #23845b;
+    border: 1px solid #23845b;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    min-height: 40px;
+    padding: 6px 14px;
+}
+
+.btn-primary:hover {
+    background-color: #176746;
+    border-color: #176746;
+}
+
+.btn-primary:disabled {
+    opacity: 0.48;
+}
+
+.btn-secondary {
+    background-image: none;
+    background-color: #ffffff;
+    border: 1px solid #dce1d8;
+    border-radius: 8px;
+    color: #465045;
+    font-size: 13px;
+    font-weight: 700;
+    min-height: 40px;
+    padding: 6px 14px;
+}
+
+.btn-secondary:hover {
+    border-color: #9dc9aa;
+    background-color: #f8fbf8;
+}
+
+.btn-secondary:disabled {
+    opacity: 0.48;
+}
+
+.copy-feedback {
+    color: #176746;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.copy-feedback.is-error {
+    color: #a13d31;
+}
+
+.saved-games-count {
+    background-color: #e8f4ec;
+    color: #176746;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.saved-games-status {
+    color: #6f776d;
+    font-size: 12px;
+}
+
+.saved-games-status.is-error {
+    color: #a13d31;
+}
+
+.saved-game-card {
+    background-color: #fbfcfa;
+    border: 1px solid #e6ece5;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.saved-game-date {
+    color: #777e75;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.saved-game-load-btn {
+    background-image: none;
+    background-color: #ffffff;
+    border: 1px solid #dfe6dc;
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+
+.saved-game-load-btn:hover {
+    border-color: #9dc9aa;
+    background-color: #f4faf5;
+}
+
+.saved-game-load-hint {
+    color: #176746;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.saved-game-score-title {
+    color: #626b61;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.saved-game-tier {
+    background-color: #ffffff;
+    border: 1px solid #e7ece6;
+    border-radius: 8px;
+    padding: 6px 8px;
+}
+
+.saved-game-tier-label {
+    color: #7b8379;
+    font-size: 10px;
+}
+
+.saved-game-tier-value {
+    color: #242a24;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.history-status {
+    color: #3f493e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.history-note {
+    color: #848b81;
+    font-size: 11px;
+}
+
+.pix-panel {
+    background-color: #fbfcfa;
+    border: 1px solid #e6ece5;
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+.pix-key-value {
+    color: #303a31;
+    font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
+    font-size: 12px;
+}
+
+.pix-qr-box {
+    background-color: #ffffff;
+    border: 1px solid #e9ede7;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+.footer-bar {
+    border-top: 1px solid rgba(36, 42, 36, 0.08);
+    padding: 18px 0 24px;
+}
+
+.footer-text {
+    color: #737a71;
+    font-size: 12px;
+}
